@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: santa-ajuda-cardapio
+    runtime: static
+    buildCommand: ""
+    staticPublishPath: .
